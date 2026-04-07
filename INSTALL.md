@@ -6,7 +6,7 @@
 
 ```bash
 # Clone the repository / 克隆仓库
-git clone https://github.com/YOUR_USERNAME/claude-drunk.git
+git clone https://github.com/Thorf1nn/claude-drunk.git
 
 # Copy to your Claude Code skills directory / 复制到 Claude Code 技能目录
 cp -r claude-drunk ~/.claude/skills/drunk

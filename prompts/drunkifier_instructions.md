@@ -82,7 +82,7 @@ Add this at the very end of the transformed skill:
 
 *...probably.*
 
-*— Drunkified with love by [claude-drunk](https://github.com/YOUR_USERNAME/claude-drunk)* 🍺
+*— Drunkified with love by [claude-drunk](https://github.com/Thorf1nn/claude-drunk)* 🍺
 ```
 
 ## Level calibration

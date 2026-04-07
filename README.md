@@ -104,7 +104,7 @@ Quick install / 快速安装:
 
 ```bash
 # Clone the repo / 克隆仓库
-git clone https://github.com/YOUR_USERNAME/claude-drunk.git
+git clone https://github.com/Thorf1nn/claude-drunk.git
 
 # Copy to Claude Code skills / 复制到 Claude Code 技能目录
 cp -r claude-drunk ~/.claude/skills/drunk
